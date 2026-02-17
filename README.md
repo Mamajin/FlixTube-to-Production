@@ -14,4 +14,6 @@ docker-compose up --build
 
 Give it some time to start, wait for the `gateway` service to come online. Then point your browser at http://localhost:4000/
 
+A new microservice called **advertise** has been added in this chapter; you can click the "Advertise" tab in the UI to see example advertisements (Shopee, Lazada, Kaidee) served by the advert service.
+
 [Click here to support my work](https://www.codecapers.com.au/about#support-my-work)

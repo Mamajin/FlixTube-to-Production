@@ -29,5 +29,11 @@ describe("flixtube front end", () => {
         await expect(secondVideo).toHaveAttribute("href", "/video?id=5ea234a5c34230004592eb33"); // Make sure link is correct.
     });
 
-    // Other tests go here.
+    // A simple assertion that the new Advertise tab is shown in the navigation bar.
+    test("navigation includes advertise link", async ({ page }) => {
+        await page.goto(`/`);
+        const advertiseLink = page.locator(".nav a", { hasText: "Advertise" });
+        await expect(advertiseLink).toHaveCount(1);
+        await expect(advertiseLink).toHaveAttribute("href", "/advertise");
+    });
 });
